@@ -1,0 +1,8 @@
+torch
+torchvision
+torchaudio
+h5py
+numpy
+pandas
+tqdm
+scipy

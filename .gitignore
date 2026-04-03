@@ -1,0 +1,11 @@
+*.log
+checkpoints/*
+h5_files/*
+data/*
+lightning_logs/*
+__pycache__/*
+mmrnet/__pycache__/*
+mmrnet/models/__pycache__/*
+mmrnet/dataset/__pycache__/*
+mmrnet/session/__pycache__/*
+pyenv_Milipoint_wsl/*
