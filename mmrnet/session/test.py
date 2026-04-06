@@ -45,5 +45,6 @@ def test(model, test_loader, plt_trainer_args, load_path, visualize):
         res = trainer.predict(plt_model, test_loader)
         Y_pred = np.concatenate([r[0] for r in res])
         Y = np.concatenate([r[1] for r in res])
-        make_video(Y_pred, Y, filename)
+        #make_video(Y_pred, Y, filename) # THERE IS NO TRAINING GROUND TRUTH TO COMPARE SO USE make_video() VERSION WITHOUT IT
+        make_video(Y_pred, filename)
         logging.info(f'Saved {filename}')

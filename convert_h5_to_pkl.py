@@ -18,8 +18,8 @@ def convert_h5_to_pkl(h5_filename='real_radar_data.h5', output_filename='data/pr
     num_frames = data.shape[0]
     raw_frames = []
     
-    # 2. Create the "Faked Out" Ground Truth (9 joints at origin)
-    dummy_kpts = np.zeros((9, 3))
+    # 2. Create the "Faked Out" Ground Truth (18 joints at origin)
+    dummy_kpts = np.zeros((18, 3))
     
     print(f"Processing {num_frames} frames...")
     for i in range(num_frames):
